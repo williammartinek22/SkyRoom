@@ -1,0 +1,6 @@
+-Change MapMagic textures to be more cartoonish
+-Add a character controller
+-Flesh out the room
+-Add interactables
+-Ask Sierra for help
+-Yeah
