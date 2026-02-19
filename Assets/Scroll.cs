@@ -2,11 +2,11 @@ using UnityEngine;
 
 public class Scroll : MonoBehaviour
 {
-    public float Speed = .001f;
+    public float Speed = .4f;
 
 
     void FixedUpdate()
     {
-        gameObject.GetComponent<Transform>().position = transform.position - new Vector3(0, 0, Speed);
+        gameObject.GetComponent<Transform>().position = transform.position + new Vector3(0, 0, Speed);
     }
 }
